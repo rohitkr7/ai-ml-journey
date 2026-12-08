@@ -1,0 +1,11 @@
+numpy
+matplotlib
+pandas
+scikit-learn
+jupyterlab
+
+# Add as you reach each phase:
+# tensorflow    # 01-ml-spec/c2-neural-nets (Week 5), to compare against the hand-written network
+# torch         # 03-llms (Week 17) and 04-deep-learning, if you use PyTorch
+# transformers  # 03-llms (Week 17), for loading base models and tokenizers
+# peft          # 03-llms (Weeks 17-20), for parameter-efficient fine-tuning (LoRA)
